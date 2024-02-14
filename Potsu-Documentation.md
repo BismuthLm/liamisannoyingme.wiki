@@ -1,5 +1,5 @@
 <div align="center">
-<h1> THIS PAGE IS OUTDATED. THE INFORMATION YOU FIND HERE MAY BE OUT OF DATE. </h1>
+<span style="color: green"> <h1> THIS PAGE IS OUTDATED. THE INFORMATION YOU FIND HERE MAY BE OUT OF DATE. </h1> </span>
 <h1>Potsu </h1>The pure js game engine<br>
 Made by and for <a href="https://github.com/Liamisannoying-Project" target="_top">The Liamisannoying Project</a>
 <br>
